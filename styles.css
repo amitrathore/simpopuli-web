@@ -353,6 +353,81 @@ p {
   border-color: rgba(255, 255, 255, 0.28);
 }
 
+.contact-section {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 0.7fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: start;
+  padding: clamp(4.5rem, 9vw, 9rem) clamp(1.25rem, 4vw, 4rem);
+  border-top: 1px solid var(--line);
+  background: var(--paper-2);
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--ink);
+  background: var(--white);
+  box-shadow: 8px 8px 0 var(--cyan);
+}
+
+.contact-form label {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.contact-form span {
+  font-size: 0.78rem;
+  font-weight: 860;
+  text-transform: uppercase;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.contact-form input {
+  min-height: 3rem;
+  padding: 0 0.85rem;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 9rem;
+  padding: 0.85rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 3px solid var(--acid);
+  outline-offset: 0;
+}
+
+.contact-form button {
+  min-height: 3.2rem;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--white);
+  font: inherit;
+  font-weight: 860;
+  cursor: pointer;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-2px);
+  background: #cf235e;
+}
+
 .policy-anchor {
   height: 1px;
   overflow: hidden;
@@ -407,7 +482,8 @@ p {
   .hero,
   .split,
   .split-tight,
-  .closing {
+  .closing,
+  .contact-section {
     grid-template-columns: 1fr;
   }
 
